@@ -1,0 +1,6 @@
+{
+  "name": "JobShield AI",
+  "description": "AI-powered fake job detection and recruitment scam analysis platform with risk scoring, detailed explanations, and SQLite scan history.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
